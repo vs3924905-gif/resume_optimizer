@@ -1,0 +1,9 @@
+SAMPLE RESUME (fictional person, for testing only)
+Asha Example
+Skills: Python, Java, SQL, Docker, Git, HTML, CSS
+Experience
+Developed REST APIs in Python and Django for an inventory system used by the college library.
+Wrote SQL queries and designed MySQL tables to store book and student records.
+Used Git for version control while working in a team of four students.
+Education
+B.Tech in Computer Science and Engineering

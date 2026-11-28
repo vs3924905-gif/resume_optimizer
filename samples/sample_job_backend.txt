@@ -1,0 +1,1 @@
+Backend Developer (fictional). We need a developer with Python, Django, REST APIs, MySQL, Docker, Linux and Git. Experience with AWS and unit testing is a plus.
